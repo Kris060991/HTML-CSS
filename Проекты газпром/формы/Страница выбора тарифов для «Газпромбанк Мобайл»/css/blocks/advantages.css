@@ -1,0 +1,48 @@
+.advantages__list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0 0 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.advantages__option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.advantages__option-unlimited {
+  background-color: #F3F4F7;
+  border-radius: 50%;
+  color: #259DD6;
+  width: 40px;
+  height: 40px;
+  padding: 14px 9px;
+}
+
+.advantages__option-transfer {
+  background-color: #F3F4F7;
+  border-radius: 50%;
+  color: #9548BD;
+  width: 40px;
+  height: 40px;
+  padding: 10px 8px;
+}
+
+.advantages__option-additional {
+  background-color: #F3F4F7;
+  border-radius: 50%;
+  color: #D713AD;
+  width: 40px;
+  height: 40px;
+  padding: 10px 10px;
+}
+
+.advantages__option-text {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.3em;
+  width: 156px;
+}

@@ -1,0 +1,20 @@
+.gallery__list {
+  list-style-type: none;
+  display: grid;
+  grid-template-columns: 1fr 190px 1fr 1fr;
+  padding: 40px 40px 40px 0;
+  margin: 0;
+  gap: 30px;
+}
+
+.gallery__item--big {
+  grid-column: span 2;
+}
+
+.gallery__item--big-row {
+  grid-row: span 2;
+}
+
+.gallery__img {
+  max-width: none;
+}

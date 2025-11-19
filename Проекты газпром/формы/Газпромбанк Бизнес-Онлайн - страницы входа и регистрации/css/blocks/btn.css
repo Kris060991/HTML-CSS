@@ -1,0 +1,42 @@
+.btn {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #FFFFFF;
+  background: #476BF0;
+  border-radius: 60px;
+  border: none;
+  padding: 14px;
+  width: 386px;
+  cursor: pointer;
+}
+.btn[disabled] {
+  background-color: #DBDFEB;
+  color: #777C9B;
+}
+
+.btn:not([disabled]):hover {
+  background-color: #3356D7;
+}
+
+.btn:focus-visible {
+  background-color: #2143C1;
+}
+
+.btn-footer {
+  border: none;
+  background-color: transparent;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #767A85;
+  padding: 0;
+  cursor: pointer;
+}
+
+.btn-input {
+  border: none;
+  background-color: transparent;
+  padding: 0;
+  cursor: pointer;
+}

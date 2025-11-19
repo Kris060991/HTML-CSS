@@ -1,0 +1,107 @@
+.card-advantages {
+  display: flex;
+  align-items: center;
+  column-gap: 100px;
+  border-radius: 10px;
+  height: 100%;
+}
+
+.card-advantages--reverse {
+  gap: 92px;
+}
+
+.card-advantages--reverse .card-advantages__content {
+  padding: 0 0 0 140px;
+}
+
+.card-advantages--heavenly {
+  background-color: #A8DCFF;
+}
+
+.card-advantages--purple {
+  background-color: #8CA3FF;
+}
+
+.card-advantages--blue {
+  background: #5E81FF;
+}
+
+.card-advantages--grey {
+  background: #7F8499;
+}
+
+.card-advantages--silver {
+  background: #F4F6FA;
+}
+
+.card-advantages--columns {
+  display: flex;
+  flex-direction: column;
+  padding: 60px 60px 0;
+}
+
+.card-advantages__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0 132px 0 0;
+}
+
+.card-advantages--blue .card-advantages__content {
+  margin: 30px 0 0;
+  padding: 0 140px 0 0;
+}
+
+.card-advantages__heading {
+  margin: 0 0 20px 0;
+  font-size: 32px;
+  line-height: 36px;
+}
+
+.card-advantages--blue .card-advantages__heading {
+  color: #FFFFFF;
+}
+
+.card-advantages--grey .card-advantages__heading {
+  color: #FFFFFF;
+}
+
+.card-advantages__description {
+  margin: 0 0 32px 0;
+  font-size: 18px;
+  line-height: 24px;
+}
+
+.card-advantages--blue .card-advantages__description {
+  color: #FFFFFF;
+}
+
+.card-advantages--reverse .card-advantages__description {
+  margin: 0;
+}
+
+.card-advantages__btn {
+  margin: 0;
+}
+
+.card-advantages__list {
+  padding: 0 0 0 15px;
+  margin: 0 0 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card-advantages__item {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+  color: #FFFFFF;
+}
+ 
+.card-advantages--columns .card-advantages__image {
+  display: flex;
+  justify-content: flex-end;
+  min-height: 324px;
+  margin: auto 0 0;
+}

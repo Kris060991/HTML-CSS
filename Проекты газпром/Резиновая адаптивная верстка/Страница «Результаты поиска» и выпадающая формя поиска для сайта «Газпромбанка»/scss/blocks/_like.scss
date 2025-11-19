@@ -1,0 +1,9 @@
+.like {
+  display: flex;
+  justify-content: flex-end;
+  margin: 0 0 15px;
+
+  @include vp-768 {
+    margin: 0 0 20px;
+  }
+}

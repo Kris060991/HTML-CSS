@@ -1,0 +1,46 @@
+.form__top {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  align-items: center;
+  margin: 0 0 20px;
+}
+
+.form__group-radio {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+.form__group-radio-name {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.14em;
+  color: #858385;
+  margin: 0 0 20px;
+}
+
+.form__radio {
+  display: flex;
+  gap: 28px;
+}
+
+.form__input {
+  padding: 28px 0 0;
+}
+
+.form__checkbox {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.form__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.form__btn {
+  margin: 0 3px 0 0;
+}

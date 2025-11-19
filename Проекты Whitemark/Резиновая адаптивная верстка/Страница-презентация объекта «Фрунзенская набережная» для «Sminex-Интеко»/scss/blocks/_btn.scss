@@ -1,0 +1,30 @@
+.btn {
+  font-family: $ff-roboto;
+  width: 220px;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 26px;
+  background-color: transparent;
+  border: 1px solid $color-fallow;
+  color: $color-fallow;
+  padding: 17px;
+  border-radius: 0 40px 0 40px;
+
+  @include vp-1023 {
+    font-size: 14px;
+    line-height: 20px;
+    padding: 14px;
+    width: 180px;
+  }
+
+  &:hover {
+    background-color: $color-fallow;
+    color: $color-rustic-red;
+  }
+
+  &:focus-visible {
+    background-color: $color-fallow;
+    color: $color-rustic-red;
+    outline: none;
+  }
+}

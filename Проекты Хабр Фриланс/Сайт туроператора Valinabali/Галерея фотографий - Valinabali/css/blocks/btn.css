@@ -1,0 +1,20 @@
+.btn {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 18px;
+  text-align: center;
+  text-decoration: none;
+  color: #FFFFFF;
+  background: #9E5FC4;
+  padding: 14px;
+  border-radius: 60px;
+  border: none;
+}
+
+.btn--big {
+  border: 1px solid #9E5FC4;
+  background: transparent;
+  color: #9E5FC4;
+  width: 100%;
+}
+

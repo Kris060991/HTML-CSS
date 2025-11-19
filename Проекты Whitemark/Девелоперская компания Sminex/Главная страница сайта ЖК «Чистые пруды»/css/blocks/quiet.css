@@ -1,0 +1,64 @@
+.quiet {
+  margin: 0 0 80px;
+}
+
+.quiet__wrapper {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  align-items: center;
+  gap: 220px;
+}
+
+.quiet__heading {
+  font-family: 'Ardeco';
+  font-weight: 400;
+  font-size: 64px;
+  line-height: 60px;
+  text-transform: uppercase;
+  margin: 0 0 24px;
+}
+
+.quiet__descr {
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 22px;
+  margin: 0 0 16px;
+}
+
+.quiet__text {
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 22px;
+  margin: 0 0 16px;
+}
+
+.quiet__list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0 0 32px;
+  padding: 0 0 0 12px;
+}
+
+.quiet__item {
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 22px;
+}
+
+.quiet__btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: transparent;
+  border: none;
+  padding: 0;
+}
+
+.quiet__buttons {
+  font-family: 'Montserrat';
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 22px;
+  color: #FFFFFF;
+}

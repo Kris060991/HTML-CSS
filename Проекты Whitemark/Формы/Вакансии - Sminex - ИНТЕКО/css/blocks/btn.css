@@ -1,0 +1,31 @@
+.btn {
+  font-family: inherit;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 20px;
+  text-align: center;
+  color: #1D252D;
+  background-color: #D6D2C4;
+  padding: 18px;
+  border: none;
+  border-radius: 40px;
+  width: 320px;
+}
+
+.btn:hover {
+  background-color: #1D252D;
+  color: #FFFFFF;
+  border: 1px solid #D6D2C4;
+}
+
+.btn:focus-visible {
+  background-color: #0E1114;
+  color: #FFFFFF;
+  outline: none;
+}
+
+.btn[disabled] {
+  background-color: rgba(214, 210, 196, 0.5);
+  border: 1px solid rgba(214, 210, 196, 0.5);
+  color: rgba(29, 37, 45, 0.5);
+}

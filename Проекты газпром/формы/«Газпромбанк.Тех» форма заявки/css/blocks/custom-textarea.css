@@ -1,0 +1,18 @@
+.custom-textarea {
+  width: 1200px;
+}
+
+.custom-textarea__field {
+  border: none;
+  border-bottom: 1px solid #CACACA;
+  min-height: 102px;
+  width: 100%;
+  font-family: inherit;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 21.6px;
+}
+
+.custom-textarea__field::placeholder {
+  color: #9B9B9B;
+}

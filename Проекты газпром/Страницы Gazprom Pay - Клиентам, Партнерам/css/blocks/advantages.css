@@ -1,0 +1,53 @@
+.advantages__main-list {
+  display: grid;
+  gap: 40px;
+  padding: 0;
+  margin: 0 0 100px;
+  list-style-type: none;
+}
+
+.advantages__main-list--second {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.advantages__main-list--second .advantages__main-item--second {
+  grid-column: span 2;
+}
+
+.advantages__list {
+  margin: 0 80px 100px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 60px;
+  list-style-type: none;
+}
+
+.advantages__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.advantages__btn {
+  height: 64px;
+  margin: 0 0 20px;
+}
+
+.advantages__word {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 28px;
+  text-align: center;
+  margin: 0 0 12px;
+}
+
+.advantages__text {
+  margin: 0;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 20px;
+  text-align: center;
+  color: #696E82;
+}

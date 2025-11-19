@@ -1,0 +1,19 @@
+.picture {
+  margin: 0 0 120px;
+
+  @include vp-1023 {
+    margin: 0 0 80px;
+  }
+
+  @include vp-767 {
+    margin: 0 0 60px;
+  }
+
+  &__img {
+    width: 100%;
+    
+    @include vp-767 {
+      min-height: 300px;
+    }
+  }
+}

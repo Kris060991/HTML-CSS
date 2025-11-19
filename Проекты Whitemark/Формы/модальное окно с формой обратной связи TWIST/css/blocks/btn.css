@@ -1,0 +1,36 @@
+.btn {
+  padding: 13px 27px;
+  font-size: 14px;
+  font-family: inherit;
+  line-height: 20px;
+  color: inherit;
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 50%);
+  cursor: pointer;
+  user-select: none;
+}
+
+.btn--secondary {
+  background-color: #23252E;
+  border: 1px solid transparent;
+}
+
+.btn--active {
+  background-color: #3C52E6;
+  padding: 20px;
+  width: 200px;
+  border: none;
+}
+
+.btn--active:disabled {
+  background-color: rgba(60, 82, 230, 0.5);
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.btn--close {
+  background-color: #3C52E6;
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  padding: 0;
+}

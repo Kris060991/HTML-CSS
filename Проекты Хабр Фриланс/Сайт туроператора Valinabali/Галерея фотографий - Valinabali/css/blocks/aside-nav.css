@@ -1,0 +1,37 @@
+.aside-nav {
+  background: #FFFFFF;
+  border-radius: 16px;
+}
+
+.aside-nav__list {
+  list-style-type: none;
+  margin: 0;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.aside-nav__link {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.aside-nav__text {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: center;
+}
+
+.aside-nav__link--color .aside-nav__text {
+  font-weight: 700;
+  color: #9E5FC4;
+}
+
+.aside-nav__btn {
+  margin: 0 25px 20px;
+  width: 165px;
+}

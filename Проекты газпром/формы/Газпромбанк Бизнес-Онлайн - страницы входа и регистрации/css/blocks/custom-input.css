@@ -1,0 +1,85 @@
+.custom-input {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.custom-input--big {
+  grid-column: span 2;
+}
+
+.custom-input--error .custom-input__field {
+  border: 1px solid #F9C4C2;
+  background-color: #FFFBFB;
+}
+
+.custom-input--error .custom-input__field ~ .custom-input__icon {
+  color: #F9C4C2;
+}
+
+.custom-input--error .custom-input__error {
+  display: block;
+}
+
+.custom-input__field {
+  border: 1px solid #CDCFDE;
+  border-radius: 8px;
+  min-height: 44px;
+  padding: 10px 40px 10px 20px;
+}
+
+.custom-input__field:hover {
+  border: 1px solid #3356D7;
+}
+
+.custom-input__field:focus-visible {
+  border: 1px solid #3356D7;
+}
+
+.custom-input__field:hover ~ .custom-input__icon {
+  color: #3356D7;
+}
+
+.custom-input__field:focus-visible ~ .custom-input__icon {
+  color: #3356D7;
+}
+
+.custom-input__field::placeholder {
+  color: #8F939F;
+}
+
+.custom-input__label {
+  font-weight: 400;
+  font-size: 14px; 
+  line-height: 16px;
+  color: #8F939F;
+  position: absolute;
+  left: 16px;
+  top: 0;
+  transform: translateY(-50%);
+  background-color: #fff;
+  user-select: none;
+  padding: 1px 4px;
+}
+
+.custom-input__icon {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+}
+
+.custom-input--code .custom-input__label {
+  font-size: 16px;
+  left: 0;
+  top: -18px;
+  width: 188px;
+}
+
+.custom-input__error {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 14px;
+  color: #F6514B;
+  margin-top: 8px;
+  display: none;
+}

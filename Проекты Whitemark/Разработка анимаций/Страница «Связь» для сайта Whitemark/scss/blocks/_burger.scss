@@ -1,0 +1,53 @@
+.burger {
+  height: 32px;
+  width: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  padding: 0;
+  background-color: transparent;
+  position: relative;
+  cursor: pointer;
+  $root: &;
+
+  .header--open & {
+    &__menu {
+      &::after {
+        width: 36px;
+        top: 0;
+        transform: translate(-50%, 0) rotate(45deg);
+        transition: top $transition-300, transform $transition-300 0.3s, width $transition-300;
+      }
+
+      &::before {
+        width: 36px;
+        top: 0;
+        transform: translate(-50%, 0) rotate(-45deg);
+        transition: top $transition-300, transform $transition-300 0.3s, width $transition-300;
+      }
+    }
+  }
+
+  &__menu {
+    position: relative;
+
+    &::before,
+    &::after {
+      background-color: $color-black;
+      border-radius: 10px;
+      content: "";
+      height: 2px;
+      left: 50%;
+      position: absolute;
+      top: -4px;
+      transform: translate(-50%, 0);
+      width: 32px;
+      transition: top $transition-300 0.3s, transform $transition-300;
+    }
+
+    &::after {
+      top: 2px;
+    }
+  }
+}

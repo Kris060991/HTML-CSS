@@ -1,0 +1,26 @@
+.beauty {
+  margin: 0 0 80px;
+}
+
+.beauty__wrap {
+  margin-bottom: 32px;
+}
+
+.beauty__heading {
+  font-family: "Ardeco";
+  margin: 0 0 24px;
+  font-weight: 400;
+  font-size: 64px;
+  line-height: 60px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.beauty__text {
+  margin: 0 auto;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+  text-align: center;
+  width: 700px;
+}

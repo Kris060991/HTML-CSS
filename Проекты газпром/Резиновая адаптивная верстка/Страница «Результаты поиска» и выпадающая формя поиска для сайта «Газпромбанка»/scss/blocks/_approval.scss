@@ -1,0 +1,9 @@
+.approval {
+  position: fixed;
+  right: 15px;
+  top: 50%;
+
+  @include vp-768 {
+    right: 20px;
+  }
+}

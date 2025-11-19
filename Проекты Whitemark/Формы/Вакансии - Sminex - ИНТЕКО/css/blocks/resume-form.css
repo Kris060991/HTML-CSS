@@ -1,0 +1,15 @@
+.resume-form {
+  margin: 0 0 120px;
+}
+
+.resume-form__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px 40px;
+  margin: 0 0 48px;
+}
+
+.resume-form__btn {
+  display: block;
+  margin: 0 auto;
+}

@@ -1,0 +1,10 @@
+.offers {
+  margin: 0 0 100px;
+}
+
+.offers__title {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 36px;
+  margin: 0 0 40px;
+}

@@ -1,0 +1,30 @@
+.header__wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0 0;
+}
+
+.header__info {
+  display: flex;
+  gap: 4px;
+}
+
+.header__text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 4px;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 16px;
+}
+
+.header__text-top {
+  color: #777B87;
+}
+
+.header__text-bottom {
+  color: #A8ACB7;
+}

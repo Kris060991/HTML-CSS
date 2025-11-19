@@ -1,0 +1,10 @@
+.btn {
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 16px;
+  color: #FFFFFF;
+  border: 2px solid #FFFFFF;
+  border-radius: 60px;
+  padding: 12px;
+  text-align: center;
+}

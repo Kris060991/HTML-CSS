@@ -1,0 +1,41 @@
+.enter__wrapper {
+  margin: 76px auto 32px;
+  width: 450px;
+  box-shadow: 0px 2px 24px 0px rgba(127, 34, 85, 0.02);
+  display: flex;
+  flex-direction: column;
+}
+
+.enter__inner {
+  padding: 30px;
+  background-color: #FFFFFF;
+  border-radius: 20px 20px 0 0;
+}
+
+.enter__name {
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 28px;
+  color: #1E222E;
+  margin: 0 0 28px;
+  text-align: center;
+}
+
+.enter__link {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #476BF0;
+  margin: 0 auto;
+  width: 162px;
+  display: block;
+  cursor: pointer;
+}
+
+.enter-form__link:hover {
+  color: #3356D7;
+}
+
+.enter__link:hover {
+  color: #3356D7;
+}

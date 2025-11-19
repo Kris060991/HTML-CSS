@@ -1,0 +1,36 @@
+.form-show {
+	position: absolute;
+	top: 341px;
+	left: 358px;
+	z-index: 2;
+	display: none;
+}
+
+.form-show--active {
+	display: block;
+}
+
+.form-show__btn {
+	position: relative;
+	border: none;
+	background-color: #FFFFFF;
+	width: 156px;
+	padding: 12px 16px;
+	cursor: pointer;
+}
+
+.form-show__text {
+	font-weight: 400;
+	font-size: 12px;
+	line-height: 14px;
+	letter-spacing: -0.04em;
+	color: #AD8361;
+}
+
+.form-show__icon {
+	color: #FFFFFF;
+	position: absolute;
+	left: -8px;
+	top: 50%;
+	transform: translateY(-50%);
+}

@@ -1,0 +1,82 @@
+.card {
+  display: flex;  
+  flex-direction: column;
+  height: 100%;
+}
+
+.card__img {
+  width: 100%;
+  height: auto;
+}
+
+.card__descr {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  height: 100%;
+  background: #F2F3EE;
+  padding: 20px 40px;
+}
+
+.card__date {
+  display: block;
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 18px;
+  color: rgba(29, 37, 45, 0.5);
+  margin: 0 0 10px;
+}
+
+.card__title {
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 26px;
+  letter-spacing: 0.02em;
+  margin: 0 0 10px;
+}
+
+.card__text {
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 22px;
+  margin: 0 0 20px;
+}
+
+.card__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: auto 0 0;
+}
+
+.card__views {
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 18px;
+  color: rgba(29, 37, 45, 0.5);
+}
+
+.card__link {
+  width: 220px;
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 18px;
+  text-align: center;
+  text-decoration: none;
+  background: #D6D2C4;
+  border-radius: 40px;
+  padding: 7px;
+}
+
+.products--two .card {
+  flex-direction: row;
+  gap: 40px;
+}
+
+.products--two .card__descr {
+  min-height: 285px;
+}
+
+.products--two .card__img {
+  width: 570px;
+}

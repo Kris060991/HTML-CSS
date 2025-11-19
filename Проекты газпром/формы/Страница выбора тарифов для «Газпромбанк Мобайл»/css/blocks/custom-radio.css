@@ -1,0 +1,55 @@
+.custom-radio {
+  position: relative;
+}
+
+.custom-radio-error .custom-radio__label::before {
+  border-color: #D72522;
+}
+
+.custom-radio__field:checked + .custom-radio__label {
+  border-color: #259DD6;
+}
+
+.custom-radio__field:checked + .custom-radio__label::before {
+  background-color: #259DD6;
+}
+
+.custom-radio__field:checked + .custom-radio__label .custom-radio__icon {
+  display: block;
+}
+
+.custom-radio__label::before {
+  content: '';
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid #259DD6;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.custom-radio__field:hover + .custom-radio__label::before {
+  border-color: #1883B6;
+}
+
+.custom-radio__field:focus-visible + .custom-radio__label::before {
+  border-color: #1883B6;
+}
+
+.custom-radio__text {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.14em;
+  color: #343033;
+  padding: 0 0 0 36px;
+}
+
+.custom-radio__icon {
+  color: #FFFFFF;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 6px;
+  display: none;
+}

@@ -1,0 +1,32 @@
+.tariffs {
+  margin: 0 0 100px;
+}
+
+.tariffs__title {
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 1.2em;
+  letter-spacing: -0.5px;
+  text-transform: uppercase;
+  margin: 0 0 60px;
+  text-align: center;
+}
+
+.tariffs__title-descr {
+  color: #259DD6;
+}
+
+.tariffs__list {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+  display: grid;
+  grid-template-columns: repeat(3, 340px);
+  gap: 16px;
+}
+
+.tariffs__item {
+  background-color: #FFFFFF;
+  border-radius: 28px;
+  border: 1px solid #E2E4E8;
+}

@@ -1,0 +1,42 @@
+.about-company {
+  display: flex;
+  gap: 100px;
+}
+
+.about-company__inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: 20px;
+}
+
+.about-company__title {
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 34px;
+  color: #26AA9A;
+  margin: 0;
+}
+
+.about-company__text {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 22px;
+  color: #FFFFFF;
+  margin: 0;
+}
+
+.about-company__link {
+  display: block;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: center;
+  text-decoration: none;
+  color: #FFFFFF;
+  padding: 14px;
+  border: 2px solid #26AA9A;
+  border-radius: 8px;
+  width: 180px;
+  margin-top: 20px;
+}

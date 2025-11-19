@@ -1,0 +1,21 @@
+.hero {
+  margin-bottom: 80px;
+}
+
+.hero__wrap {
+  margin-bottom: 46px;
+}
+
+.hero__heading {
+  margin: 0;
+  font-family: "Ardeco", "Arial", sans-serif;
+  font-weight: 400;
+  font-size: 70px;
+  line-height: 70px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.hero__image {
+  width: 100%;
+}

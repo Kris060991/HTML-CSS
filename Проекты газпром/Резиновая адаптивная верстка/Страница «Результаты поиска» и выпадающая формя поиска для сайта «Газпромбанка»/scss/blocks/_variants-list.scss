@@ -1,0 +1,24 @@
+.variants-list {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+
+  &--empty {
+    margin: 0 0 60px;
+
+    @include vp-768 {
+      margin: 0 0 80px;
+    }
+
+    @include vp-1024 {
+      margin: 0 auto 80px;
+    }
+  }
+
+  @include vp-1024 {
+    max-width: 806px;
+  }
+}

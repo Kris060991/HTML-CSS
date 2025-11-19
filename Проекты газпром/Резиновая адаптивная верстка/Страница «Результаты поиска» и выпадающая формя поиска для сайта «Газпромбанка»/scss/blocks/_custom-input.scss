@@ -1,0 +1,75 @@
+.custom-input {
+  position: relative;
+  width: auto;
+
+  &--window {
+    width: 100%;
+  }
+
+  @include vp-1024 {
+    width: 680px;
+
+    &--window {
+      width: 100%;
+    }
+  }
+
+  &__field {
+    border: 1px solid $color-periwinkle;
+    border-radius: 8px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 18px;
+    padding: 16px 87px 16px 15px;
+    width: 100%;
+
+    &:hover {
+      border-color: $color-manatee;
+    }
+
+    &:focus-visible {
+      border-color: $color-royal-blue-1;
+      outline: none;
+    }
+
+    @include vp-768 {
+      padding: 18px 87px 18px 20px;
+    }
+  }
+
+  &__buttons {
+    display: flex;
+    gap: 12px;
+    position: absolute;
+    right: 5%;
+    top: 50%;
+    transform: translateY(-50%);
+
+    @include vp-768 {
+      gap: 16px;
+      right: 3%;
+    }
+  }
+
+  &__button {
+    width: 24px;
+    height: 24px;
+    border: none;
+    background-color: transparent;
+    padding: 0;
+    cursor: pointer;
+
+    &:hover .custom-input__button-icon,
+    &:focus-visible .custom-input__button-icon  {
+      color: $color-royal-blue-1;
+    }
+
+    &:focus-visible {
+      outline: none;
+    }
+  }
+
+  &__button-icon {
+    color: $color-dark-gray;
+  }
+}

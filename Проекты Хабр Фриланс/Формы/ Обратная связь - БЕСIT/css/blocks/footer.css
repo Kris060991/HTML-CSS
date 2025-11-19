@@ -1,0 +1,60 @@
+.footer {
+  flex-shrink: 0;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.footer__wrapper {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+}
+
+.footer__info {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.footer__copyright {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 166px;
+}
+
+.footer__copyright-icon {
+  flex-shrink: 0;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.footer__copyright-text {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 16px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.footer__connection {
+  display: flex;
+  gap: 32px;
+}
+
+.footer__text {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 16px;
+  text-align: right;
+  width: 230px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.footer__contacts {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.footer__form {
+  width: 280px;
+}

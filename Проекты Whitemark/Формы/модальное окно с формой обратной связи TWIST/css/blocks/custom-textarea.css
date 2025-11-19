@@ -1,0 +1,25 @@
+.custom-textarea {
+  position: relative;
+}
+
+.custom-textarea__field {
+  border: none;
+  border-bottom: 1px solid #C8C8CA;
+  resize: none;
+  width: 460px;
+  min-height: 100px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.custom-textarea__label {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 24px;
+  color: #99999E;
+  position: absolute;
+  left: 0;
+  top: -10px;
+  transform: translateY(-50%);
+}

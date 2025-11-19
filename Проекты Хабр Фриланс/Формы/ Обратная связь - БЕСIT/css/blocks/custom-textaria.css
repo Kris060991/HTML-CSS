@@ -1,0 +1,36 @@
+.custom-textaria {
+  position: relative;
+  width: 540px;
+}
+
+.custom-textaria__field {
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 16px 64px 16px 24px;
+  font-weight: 400;
+  font-size: 22px;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  width: 100%;
+  height: 64px;
+  resize: none;
+}
+
+.custom-textaria__field::placeholder {
+  color: #fff;
+}
+
+.custom-textaria__btn {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 20px;
+}
+
+.custom-textaria__icon {
+  color: #FFFFFF;
+  flex-shrink: 0;
+}

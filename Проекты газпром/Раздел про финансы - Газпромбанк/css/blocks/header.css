@@ -1,0 +1,22 @@
+.header {
+  background: linear-gradient(90deg, #415BD2 0%, #8DA1F7 100%);
+  padding: 9px 0 20px;
+  margin: 0 0 60px;
+}
+
+.header__wrapper {
+  display: flex;
+  align-items: center;
+  padding: 19px 0 0;
+  justify-content: space-between;
+}
+
+.header__logo {
+  display: flex;
+  align-items: center;
+}
+
+.header__buttons {
+  display: flex;
+  gap: 12px;
+}

@@ -1,0 +1,83 @@
+.cookie {
+  max-width: 330px;
+  padding: 12px;
+  gap: 29px;
+  background-color: $color-white;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px 0 $color-volcan;
+  display: none;
+
+  &--active {
+    display: flex;
+  }
+
+  @include vp-768 {
+    max-width: 380px;
+    padding: 16px;
+  }
+
+  &__text {
+    font-weight: 400;
+    font-size: 10px;
+    line-height: 12px;
+    margin: 0;
+    position: relative;
+
+    &::after {
+      content: '';
+      display: flex;
+      width: 1px;
+      height: 100%;
+      background-color: $color-hawkes-blue;
+      position: absolute;
+      top: 0;
+      right: -10px;
+    }
+
+    @include vp-768 {
+      font-size: 12px;
+      line-height: 14px;
+    }
+
+    @include vp-1024 {
+      font-size: 13px;
+      line-height: 16px;
+    }
+  }
+
+  &__link {
+    color: $color-royal-blue-1;
+  }
+
+  &__btn {
+    width: 20px;
+    height: 20px;
+    background-color: transparent;
+    border: none;
+    color: $color-mischka;
+    padding: 0;
+    margin: auto 0;
+    cursor: pointer;
+
+    &:hover .cookie__icon,
+    &:focus-visible .cookie__icon  {
+      color: $color-royal-blue-1;
+    }
+
+    &:focus-visible {
+      outline: none;
+    }
+
+    @include vp-768 {
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  &__icon {
+    @include vp-768 {
+      width: 24px;
+      height: 24px;
+    }
+  }
+}

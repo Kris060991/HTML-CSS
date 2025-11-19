@@ -1,0 +1,74 @@
+.btn-m {
+  display: block;
+  width: 276px;
+  background: linear-gradient(270deg, #537CCB 0%, #13AED7 100%);
+  border: none;
+  border-radius: 16px;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.25em;
+  letter-spacing: -0.5px;
+  color: #FFFFFF;
+  padding: 18px 58px;
+  cursor: pointer;
+}
+
+.btn {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.14em;
+  color: #FFFFFF;
+  background-color: #239DD6;
+  width: 131px;
+  padding: 12px 20px;
+  border-radius: 60px;
+  border: none;
+}
+
+.btn:hover {
+  background-color: #9D1881;
+}
+
+.btn:focus-visible {
+  background-color: #771061;
+}
+
+.btn[disabled] {
+  background-color: #F0F0F0;
+  color: #858385;
+}
+
+.btn-m--blue:hover {
+  background: #537CCB;
+}
+
+.btn-m--blue:focus-visible {
+  background: #537CCB;
+  outline: none;
+}
+
+.btn-m--purple {
+  background: linear-gradient(270deg, #9548BD 0%, #547CCB 100%);
+}
+
+.btn-m--purple:hover {
+  background: #9548BD;
+}
+
+.btn-m--purple:focus-visible {
+  background: #9548BD;
+  outline: none;
+}
+
+.btn-m--pink {
+  background: linear-gradient(270deg, #D812AE 0%, #9548BD 100%);
+}
+
+.btn-m--pink:hover {
+  background: #D812AE;
+}
+
+.btn-m--pink:focus-visible {
+  background: #D812AE;
+  outline: none;
+}

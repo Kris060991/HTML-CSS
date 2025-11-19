@@ -1,0 +1,20 @@
+.search-window {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  &__wrapper {
+    @include vp-1024 {
+      display: flex;
+      gap: 16px;
+    }
+  }
+
+  &__btn {
+    display: none;
+
+    @include vp-1024 {
+      display: flex;
+    }
+  }
+}

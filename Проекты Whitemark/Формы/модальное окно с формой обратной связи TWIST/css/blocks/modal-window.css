@@ -1,0 +1,46 @@
+.modal-window {
+  display: none;
+  position: absolute;
+  left: 50%;
+  bottom: 28px;
+  transform: translateX(-50%);
+}
+
+.modal-window--active {
+  display: block;
+}
+
+.modal-window__descr {
+  position: relative;
+  width: 260px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  background-color: #3C52E6;
+  margin: 0 auto;
+  padding: 16px 20px 18px;
+}
+
+.modal-window__title {
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 36px;
+  text-transform: uppercase;
+  text-align: center;
+  margin: 0 0 6px;
+}
+
+.modal-window__text {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 14px;
+  text-align: center;
+  margin: 0 0 0 21px;
+}
+
+.modal-window__icon {
+  color: #FFFFFF;
+  position: absolute;
+  left: 41px;
+  top: 58px;
+}

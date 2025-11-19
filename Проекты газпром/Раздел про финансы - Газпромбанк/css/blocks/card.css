@@ -1,0 +1,45 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.card__img {
+  border-radius: 16px;
+  margin: 0 0 20px;
+  height: 190px;
+}
+
+.card__top {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin: 0 0 16px;
+}
+
+.card__words {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 16px;
+  color: #696E82;
+}
+
+.card__group {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.card__title {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.card__text {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+}

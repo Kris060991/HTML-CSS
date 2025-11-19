@@ -1,0 +1,21 @@
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+  gap: 30px;
+  margin-bottom: 30px;
+  list-style-type: none;
+}
+
+.products__item {
+  width: calc(50% - 15px);
+}
+
+.products--two {
+  flex-direction: column;
+}
+
+.products--two .products__item {
+  width: 100%;
+}

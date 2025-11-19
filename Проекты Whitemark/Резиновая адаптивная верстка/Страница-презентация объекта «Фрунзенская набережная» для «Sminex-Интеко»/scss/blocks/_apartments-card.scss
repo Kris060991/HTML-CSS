@@ -1,0 +1,60 @@
+.apartments-card {
+  border-width: 1px 1px 0 1px;
+  border-style: solid;
+  border-color: $color-fallow;
+  height: 100%;
+  border-radius: 600px 600px 0 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 20px;
+
+  @include vp-1023 {
+    gap: 20px;
+  }
+
+  &__number {
+    font-family: $ff-tenor;
+    font-weight: 400;
+    font-size: 140px;
+    line-height: 100px;
+    letter-spacing: -0.04em;
+    text-align: center;
+    text-transform: uppercase;
+    color: $color-fallow;
+
+    @include vp-1023 {
+      font-size: 90px;
+      line-height: 70px;
+    }
+
+    @include vp-767 {
+      font-size: 70px;
+      line-height: 50px;
+    }
+  }
+
+  &__text {
+    font-family: $ff-tenor;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 26px;
+    letter-spacing: -0.08em;
+    text-align: center;
+    text-transform: uppercase;
+    color: $color-fallow;
+    max-width: 260px;
+
+    @include vp-1023 {
+      font-size: 14px;
+      line-height: 18px;
+    }
+
+    @include vp-767 {
+      font-size: 12px;
+      line-height: 16px;
+    }
+  }
+}

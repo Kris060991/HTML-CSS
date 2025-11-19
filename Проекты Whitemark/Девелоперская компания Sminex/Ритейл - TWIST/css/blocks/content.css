@@ -1,0 +1,80 @@
+.content {
+  min-height: calc(100vh - 80px);
+}
+
+.content__wrapper {
+  display: grid;
+  grid-template-columns: 1fr 640px;
+  padding: 0 0 0 60px;
+}
+
+.content__descr {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+.content__title {
+  margin: 0 0 32px;
+  font-size: 60px;
+  font-weight: 400;
+  line-height: 70px;
+  text-transform: uppercase;
+}
+
+.content__title-descr {
+  display: block;
+}
+
+.content__advantages {
+  display: flex;
+  gap: 47px;
+  margin: 0 0 60px;
+}
+
+.content__label {
+  width: 110px;
+  height: 110px;
+  background: #FFFFFF;
+  border-radius: 8px;
+  display: flex;
+  padding: 16px 15px 14px;
+  margin: 0 8px 0 0;
+}
+
+.content__text {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 18px;
+  text-align: center;
+  color: #3C52E6;
+}
+
+.content__text-big {
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 40px;
+  letter-spacing: -0.1em;
+  text-align: center;
+  color: #3C52E6;
+}
+
+.content__list {
+  margin: 0;
+  padding: 0;
+}
+
+.content__item {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 18px;
+}
+
+.content__item:not(:last-child) {
+  margin: 0 0 4px;
+}
+
+.content__btn {
+  width: 219px;
+}

@@ -1,0 +1,26 @@
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 8px;
+  background-color: #476BF0;
+  color: #FFF;
+  text-align: center;
+  font-family: "Noto Sans", "Arial", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 16px;
+}
+
+.btn--size-xl {
+  font-size: 15px;
+  line-height: 20px;
+  width: 224px;
+  padding: 18px;
+}
+
+.btn--size-s {
+  padding: 16px;
+  width: 56px;
+}

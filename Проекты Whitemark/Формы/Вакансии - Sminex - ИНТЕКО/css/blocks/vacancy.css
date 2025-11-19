@@ -1,0 +1,119 @@
+.vacancy {
+  padding: 40px 0 20px;
+}
+
+.vacancy__head {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 40px;
+}
+
+.vacancy__title {
+  margin: 0;
+  font-weight: 200;
+  font-size: 60px;
+  line-height: 72px;
+  text-transform: uppercase;
+}
+
+.vacancy__descr {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.vacancy__contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.vacancy__text {
+  font-weight: 300;
+  font-size: 12px;
+  line-height: 14px;
+  text-align: right;
+}
+
+.vacancy__connect {
+  display: flex;
+  gap: 10px;
+}
+
+.vacancy__tel {
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 22px;
+  color: #1D252D;
+  border-right: 1px solid #1D252D;
+  padding-right: 10px;
+}
+
+.vacancy__tel:hover {
+  text-decoration: underline;
+}
+
+.vacancy__mail {
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 22px;
+  color: #1D252D;
+}
+
+.vacancy__mail:hover {
+  text-decoration: underline;
+}
+
+.vacancy__link {
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 18px;
+  text-decoration: underline;
+  color: #1D252D;
+  text-align: right;
+}
+
+.vacancy__link:hover {
+  color: rgba(29, 37, 45, 0.5);
+}
+
+.vacancy__list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0 0 95px;
+}
+
+.vacancy__item {
+  border-bottom: 1px solid #D6D2C4;
+}
+
+.vacancy__item:first-child {
+  border-top: 1px solid #D6D2C4;
+}
+
+.vacancy__item:hover {
+  background-color: rgba(214, 210, 196, 0.2);
+}
+
+.vacancy__link-job {
+  display: flex;
+  justify-content: space-between;
+  color: #1D252D;
+  padding: 28px;
+}
+
+.vacancy__link-job-title {
+  margin: 0;
+  font-weight: 300;
+  font-size: 20px;
+  line-height: 24px;
+  text-transform: uppercase;
+}
+
+.vacancy__link-job-salary {
+  margin: 0;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 20px;
+  text-align: right;
+}

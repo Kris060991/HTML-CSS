@@ -1,0 +1,90 @@
+.news {
+  margin: 0 0 60px 0;
+
+  @include vp-768 {
+    margin: 0 0 80px;
+  }
+
+  @include vp-1024 {
+    margin: 0 0 100px;
+  }
+
+  @include vp-1304 {
+    margin: 0 0 120px;
+  }
+
+  &__title {
+    margin: 0 0 28px 0;
+    font-weight: 600;
+    font-size: 27px;
+    line-height: 32px;
+
+    @include vp-768 {
+      margin: 0 0 33px;
+    }
+
+    @include vp-1024 {
+      font-size: 40px;
+      line-height: 44px;
+      letter-spacing: -0.04em;
+      text-align: center;
+      margin: 0 0 48px;
+    }
+
+    @include vp-1304 {
+      margin: 0 0 60px;
+    }
+  }
+
+  &__list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 28px 0;
+    display: grid;
+    gap: 16px;
+
+    @include vp-768 {
+      margin: 0 0 32px;
+    }
+
+    @include vp-1024 {
+      grid-template-columns: repeat(2, 1fr);
+      margin: 0 0 48px;
+    }
+
+    @include vp-1304 {
+      grid-template-columns: repeat(3, 1fr);
+      margin: 0 0 60px;
+    }
+  }
+
+  &__item {
+    &--large {
+      @include vp-1024 {
+        grid-column: span 2;
+      }
+
+      @include vp-1304 {
+        grid-column: unset;
+      }
+    }
+  }
+
+  &__button {
+    width: 100%;
+
+    @include vp-1024 {
+      width: 160px;
+      margin: 0 auto;
+    }
+
+    &:hover {
+      background-color: $color-blue-zodiac;
+    }
+
+    &:focus-visible {
+      background-color: $color-blue-zodiac;
+      outline: none;
+    }
+  }
+}

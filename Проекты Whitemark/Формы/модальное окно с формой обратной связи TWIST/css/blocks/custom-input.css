@@ -1,0 +1,30 @@
+.custom-input {
+  position: relative;
+  width: 280px;
+}
+
+.custom-input__field {
+  border: none;
+  border-bottom: 1px solid #C8C8CA;
+  font-family: inherit;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 28px;
+  padding: 0 20px 10px 0;
+  width: 100%;
+}
+
+.custom-input__field::placeholder {
+  color: #99999E;
+}
+
+.custom-input__label {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 24px;
+  color: #99999E;
+  position: absolute;
+  left: 0;
+  top: -10px;
+  transform: translateY(-50%);
+}

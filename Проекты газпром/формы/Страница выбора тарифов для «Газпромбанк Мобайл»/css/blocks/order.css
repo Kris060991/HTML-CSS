@@ -1,0 +1,28 @@
+.order {
+  margin: 0 0 100px;
+}
+
+.order__title {
+  font-weight: 600;
+  font-size: 44px;
+  line-height: 1.2em;
+  margin: 0 0 40px;
+  text-align: center;
+}
+
+.order__security {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1.2em;
+  color: #858385;
+  margin: 0 0 0 56px;
+}
+
+.order__link {
+  color: #239DD6;
+  text-decoration: underline;
+}
+
+.order__link:hover {
+  color: #9D1881;
+}

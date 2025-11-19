@@ -1,0 +1,122 @@
+.tariffs-card {
+  padding: 36px 32px 24px;
+}
+
+.tariffs-card__head {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin: 0 0 26px;
+}
+
+.tariffs-card__head--none .tariffs-card__title {
+  margin: 0;
+}
+
+.tariffs-card__title {
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 1.2em;
+  margin: 0 0 26px;
+}
+
+.tariffs-card__title-text {
+  background: linear-gradient(90deg, #537CCB 0%, #9648BD 100%);
+  border-radius: 60px;
+  padding: 6px 15px;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.1em;
+  letter-spacing: -0.5px;
+  text-align: center;
+  color: #FFFFFF;
+}
+
+.tariffs-card__descr {
+  display: grid;
+  grid-template-columns: 1fr 105px 1fr;
+  margin: 0 0 23px;
+  position: relative;
+  padding-top: 5px;
+}
+
+.tariffs-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.tariffs-card__info:first-child {
+  padding-right: 20px;
+}
+
+.tariffs-card__info:last-child {
+  padding-left: 17px;
+}
+
+.tariffs-card__info--line::before {
+  content: '';
+  height: 34px;
+  width: 2px;
+  background-color: #999899;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 83px;
+}
+
+.tariffs-card__info--line::after {
+  content: '';
+  height: 34px;
+  width: 2px;
+  background-color: #999899;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 188px;
+}
+
+.tariffs-card__count {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.2em;
+  text-align: center;
+}
+
+.tariffs-card__count-value {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.3em;
+  text-align: center;
+}
+
+.tariffs-card__link {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin: 0 0 28px;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.1em;
+  color: #259DD6;
+}
+
+.tariffs-card__link:hover {
+  color: #9D1881;
+}
+
+.tariffs-card__link:hover .tariffs-card__link-icon {
+  color: #9D1881;
+}
+
+.tariffs-card__form-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0 0 20px;
+}
+
+.tariffs-card__link-icon {
+  color: #259DD6;
+}
+

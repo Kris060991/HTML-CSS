@@ -1,0 +1,39 @@
+.btn {
+  padding: 14px 24px;
+  font-family: "Noto Sans", "Arial", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 20px;
+  border: none;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.btn--second {
+  padding: 18px 32px;
+  font-size: 15px;
+  line-height: 20px;
+  background-color: #476BF0;
+}
+
+.btn--third {
+  color: #1E222E;
+  padding: 14px 32px;
+  font-size: 15px;
+  line-height: 20px;
+  background-color: #FFFFFF;
+}
+
+.btn--fourth {
+  font-size: 13px;
+  line-height: 16px;
+  padding: 12px;
+  width: 143px;
+}
+
+.btn--advantages {
+  background: #476BF0;
+  border-radius: 12px;
+  padding: 16px;
+}
+

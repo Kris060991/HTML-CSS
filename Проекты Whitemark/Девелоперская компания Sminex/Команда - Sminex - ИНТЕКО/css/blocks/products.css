@@ -1,0 +1,12 @@
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+  gap: 30px;
+  list-style-type: none;
+}
+
+.products__item {
+  width: calc(50% - 15px);
+}

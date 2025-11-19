@@ -1,0 +1,54 @@
+.custom-radio {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.custom-radio--big {
+  grid-column: span 2;
+}
+
+.custom-radio__label {
+  border: 1px solid #AD8361;
+  width: 100%;
+  text-align: center;
+  padding: 2px 0;
+  cursor: pointer;
+  color: #AD8361;
+}
+
+.custom-radio__label--border {
+  border-right: none;
+}
+
+.custom-radio__label--border-top {
+  border-top: none;
+}
+
+.custom-radio__text {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 14px;
+  letter-spacing: 0.04em;  
+}
+
+.custom-radio__field:checked + .custom-radio__label {
+  background-color: #AD8361;
+  color: #FFFFFF;
+}
+
+.custom-radio__field:hover + .custom-radio__label {
+  color: #090909;
+}
+
+.custom-radio__field:focus-visible + .custom-radio__label {
+  background-color: #EFEDE7;
+  color: #AD8361;
+}
+
+.custom-radio__field[disabled] + .custom-radio__label {
+  border-color: rgba(173, 131, 97, 0.5);
+  background-color: rgba(243, 243, 243, 0.5);
+  color: rgba(173, 131, 97, 0.5);
+}

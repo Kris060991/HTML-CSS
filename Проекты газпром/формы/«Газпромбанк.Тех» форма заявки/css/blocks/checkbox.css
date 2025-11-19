@@ -1,0 +1,20 @@
+
+.checkbox {
+  position: relative;
+}
+
+.checkbox__name {
+  font-weight: 300;
+  font-size: 22px;
+  line-height: 26.4px;
+  padding: 0;
+  margin: 0 0 28px 28px;
+}
+
+.checkbox__icon {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+

@@ -1,0 +1,78 @@
+.form-filter {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  position: relative;
+}
+
+.form-filter__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.form-filter__text {
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: -0.04em;
+}
+
+.form-filter__close {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  border: none;
+  background-color: transparent;
+  padding: 0;
+  cursor: pointer;
+}
+
+.form-filter__close:hover {
+  color: #AD8361;
+}
+
+.form-filter__close:hover .form-filter__icon {
+  color: #AD8361;
+}
+
+.form-filter__close-text {
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+}
+
+.form-filter__icon {
+  color: #090909;
+}
+
+.form-filter__inner {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+.form-filter__title {
+  font-weight: 300;
+  font-size: 12px;
+  line-height: 14px;
+  letter-spacing: -0.04em;
+  margin: 0 0 16px;
+}
+
+.form-filter__wrapper {
+  display: flex;
+}
+
+.form-filter__wrapper--two {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.form-filter__checkbox {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}

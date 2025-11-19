@@ -1,0 +1,13 @@
+.social {
+  list-style-type: none;
+  margin: 0 0 42px;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 72px;
+}
+
+.social__icon {
+  flex-shrink: 0;
+}

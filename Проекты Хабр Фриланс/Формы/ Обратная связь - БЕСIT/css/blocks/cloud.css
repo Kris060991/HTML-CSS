@@ -1,0 +1,100 @@
+.cloud {
+  border-radius: 40px;
+  padding: 32px 40px;
+}
+
+.cloud--blue {
+  width: 334px;
+  background-color: #243961;
+  position: relative;
+}
+
+.cloud--blue .cloud__img {
+  position: absolute;
+  top: -43px;
+  left: -110px;
+  z-index: -1;
+}
+
+.cloud--pink {
+  width: 297px;
+  background-color: #61235F;
+  position: relative;
+}
+
+.cloud--pink .cloud__icon {
+  position: absolute;
+  color: #61235F;
+  bottom: 0;
+  left: -17px;
+}
+
+.cloud--green {
+  width: 283px;
+  background-color: #315C51;
+}
+
+.cloud--green .cloud__icon {
+  position: absolute;
+  color: #315C51;
+  bottom: 0;
+  left: -17px;
+}
+
+.cloud--red {
+  width: 363px;
+  background-color: #6A2844;
+  color: #6A2844;
+}
+
+.cloud--red .cloud__icon {
+  color: #6A2844;
+  position: absolute;
+  bottom: 0;
+  left: -17px;
+}
+
+.cloud--purple {
+  width: 423px;
+  background-color: #432858;
+  position: relative;
+}
+
+.cloud--purple .cloud__img {
+  position: absolute;
+  top: -45px;
+  right: -114px;
+  z-index: -1;
+}
+
+.cloud--brown {
+  width: 303px;
+  background-color: #62432C;
+}
+
+.cloud--brown .cloud__icon {
+  color: #62432C;
+  position: absolute;
+  bottom: 0;
+  right: -17px;
+}
+
+.cloud--light-green {
+  width: 363px;
+  background-color: #676A47;
+}
+
+.cloud--light-green .cloud__icon {
+  color: #676A47;
+  position: absolute;
+  bottom: 0;
+  right: -17px;
+}
+
+.cloud__text {
+  margin: 0;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+  color: rgba(255, 255, 255, 0.7);
+}

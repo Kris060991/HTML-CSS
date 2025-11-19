@@ -1,0 +1,47 @@
+.breadcrumbs {
+  margin: 0 0 40px;
+
+  @include vp-1024 {
+    padding: 20px 0 0;
+  }
+
+  &__list {
+    padding: 0;
+    margin: 0;
+    list-style-type: none;
+    display: flex;
+    gap: 19px;
+  }
+
+  &__link {
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 16px;
+    color: $color-storm-grey-1;
+    display: flex;
+    position: relative;
+
+    &::after {
+      content: "";
+      height: 3px;
+      width: 3px;
+      background-color: $color-storm-grey-1;
+      position: absolute;
+      right: -12px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    &--active {
+      color: $color-black-russian;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+
+    @include vp-1024 {
+      font-size: 14px;
+      line-height: 18px;
+    }
+  }
+}

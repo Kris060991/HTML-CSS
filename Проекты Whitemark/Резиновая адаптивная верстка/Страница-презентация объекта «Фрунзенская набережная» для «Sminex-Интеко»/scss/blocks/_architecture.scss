@@ -1,0 +1,159 @@
+.architecture {
+  margin: 0 0 120px;
+
+  @include vp-1023 {
+    margin: 0 0 80px;
+  }
+
+  @include vp-767 {
+    margin: 0 0 60px;
+  }
+
+  &__top {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 0 40px;
+    align-items: center;
+
+    @include vp-1023 {
+      margin: 0 0 20px;
+    }
+
+    @include vp-767 {
+      flex-direction: column;
+      gap: 14px;
+      margin: 0 0 40px;
+    }
+  }
+
+  &__title {
+    font-family: $ff-tenor;
+    font-weight: 400;
+    font-size: 34px;
+    line-height: 44px;
+    letter-spacing: -0.08em;
+    text-transform: uppercase;
+    color: $color-fallow;
+    max-width: 400px;
+    margin: 0;
+
+    @include vp-1023 {
+      font-size: 24px;
+      line-height: 30px;
+      max-width: 230px;
+    }
+
+    @include vp-767 {
+      font-size: 20px;
+      line-height: 24px;
+      max-width: 295px;
+      text-align: center;
+    }
+  }
+
+  &__text {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+    max-width: 400px;
+    margin: 0;
+
+    @include vp-1023 {
+      font-size: 14px;
+      line-height: 20px;
+      max-width: 230px;
+    }
+
+    @include vp-767 {
+      max-width: 295px;
+      text-align: center;
+    }
+  }
+
+  &__list {
+    width: 100%;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6%;
+
+    @media (max-width: 1200px) {
+      gap: 50px;
+    }
+
+    @media (max-width: 766px) {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    @include vp-1023 {
+      gap: 19px;
+    }
+
+    @media (max-width: 550px) {
+      display: flex;
+      flex-wrap: nowrap;
+      overflow: auto;
+      gap: 10px;
+      margin: 0 -10px;
+      padding: 0 10px;
+      width: auto;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+  }
+
+  &__item {
+    @include vp-767 {
+      flex-shrink: 0;
+    }
+  }
+
+  &__img {
+    border-radius: 0 0 600px 600px;
+    margin: 0 0 20px;
+
+    &--reserse {
+      border-radius: 600px 600px 0 0;
+    }
+
+    @include vp-1023 {
+      width: 100%;
+      height: 410px;
+    }
+
+    @media (max-width: 700px) {
+      height: 385px;
+    }
+
+    @media (max-width: 600px) {
+      height: 285px;
+    }
+  }
+
+  &__item-text {
+    font-family: $ff-tenor;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 26px;
+    letter-spacing: -0.08em;
+    text-align: center;
+    text-transform: uppercase;
+    color: $color-fallow;
+    margin: 0;
+
+    @include vp-1023 {
+      font-size: 14px;
+      line-height: 18px;
+    }
+
+    @include vp-767 {
+      font-size: 12px;
+      line-height: 16px;
+      max-width: 160px;
+    }
+  }
+}
